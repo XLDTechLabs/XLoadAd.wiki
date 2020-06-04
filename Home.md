@@ -1,7 +1,7 @@
 Welcome to the XLoad Ad Partner
 
 ### Note
-To proceed on this documentation, kindly contact support@xload.io to get the necessary keys
+To proceed on this documentation, kindly contact support@xload.io to get the necessary keys and to setup/promote your awesome application
 
 # XLoad Ad App Partner Setup
 **Add this to your project build.gradle file**
