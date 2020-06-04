@@ -23,7 +23,8 @@ repositories {
 **Add the dependency**
 ```
 dependencies {
-     implementation 'com.github.XLDTechLabs:XLoadAd:Tag'
+     implementation 'com.github.XLDTechLabs:XLoadAd:0.1.0'
+     implementation 'com.appsflyer:af-android-sdk:5.0.0'
 }
 ```
 
@@ -34,6 +35,7 @@ dependencies {
 ```
 dependencies {
      implementation 'com.android.installreferrer:installreferrer:1.1'
+
 }
 ```
 
@@ -103,7 +105,7 @@ class XLoadAdApplication : Application() {
     }
 }
 ```
-Also don't forget to add it in AndroidManifest file
+**Also don't forget to add it in AndroidManifest file**
 ```
  <application
      android:name=".XLoadAdApplication"
@@ -112,6 +114,14 @@ Also don't forget to add it in AndroidManifest file
      ...
  </application>
 ```
+
+**Backup rules**
+
+If you add `android:fullBackupContent="true"` inside the <application> tag in the AndroidManifest.xml, you might get the error:
+
+`Manifest merger failed : Attribute application@fullBackupContent value=(true)`
+
+To fix this error, add `tools:replace="android:fullBackupContent"` in the <application> tag in the AndroidManifest.xml file.
 
 ***
 
