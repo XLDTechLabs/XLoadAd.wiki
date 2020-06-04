@@ -21,6 +21,7 @@ repositories {
 ```
 
 **Add the dependency**
+ - You can find the latest version of XLoadAd sdk [here](https://github.com/XLDTechLabs/XLoadAd/releases)
 ```
 dependencies {
      implementation 'com.github.XLDTechLabs:XLoadAd:0.1.0'
