@@ -31,7 +31,7 @@ dependencies {
 
 ***
 
-### Android Install Referrer
+## Android Install Referrer
 **Add the Android Install Referrer as a dependency. You can find the latest version [here](https://mvnrepository.com/artifact/com.android.installreferrer/installreferrer/1.0)**
 ```
 dependencies {
@@ -44,7 +44,7 @@ dependencies {
 
 ***
 
-### Setting Required Permission
+## Setting Required Permission
 **Add the following permissions to AndroidManifest.xml**
 ```
 <uses-permission android:name="android.permission.INTERNET" />
@@ -66,7 +66,7 @@ dependencies {
 ```
 
 ***
-# Implementing and initializing the XLoad Ad Partner SDK
+## Implementing and initializing the XLoad Ad Partner SDK
 **Asked your XLoad account manager about**
  - SDK Dev Key
 
